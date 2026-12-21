@@ -138,7 +138,6 @@ To evolve this system from an offline production artifact into a full-scale MLOp
 ```text
 olist-delivery-delay-ai/
 ├── README.md
-├── requirements.txt
 ├── notebooks/
 │   └── olist_operational_ai.ipynb
 ├── models/
@@ -146,3 +145,10 @@ olist-delivery-delay-ai/
 └── images/
     ├── shap_dispatch_summary.png
     └── roi_threshold_curve.png
+```
+## 👨‍💻 Author
+**Mohammed Arif Mahyoub Haider**
+
+*Electrical Engineer - Computer and Industrial Control*
+
+---
